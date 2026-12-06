@@ -2273,3 +2273,68 @@
 2026-11-29T10:31:12  INFO        Output file:                  output/ip_docs.jsonl  (593.6 MB)
 2026-11-29T10:31:12  INFO        Stats written to:             output/filter_stats.json
 2026-11-29T10:31:12  INFO      ============================================================
+2026-12-06T10:00:06  INFO      ============================================================
+2026-12-06T10:00:06  INFO      filter_ip.py — Open Australian Legal Corpus IP filter
+2026-12-06T10:00:06  INFO      Started at 2026-12-06T10:00:06.324308+00:00
+2026-12-06T10:00:06  INFO      dry_run=False  resume=False
+2026-12-06T10:00:07  INFO      Loading corpus stream (this may take a moment)…
+2026-12-06T10:00:49  INFO      Progress: 5,000 streamed | 207 matched | 121 docs/sec
+2026-12-06T10:01:34  INFO      Progress: 10,000 streamed | 410 matched | 115 docs/sec
+2026-12-06T10:02:17  INFO      Progress: 15,000 streamed | 651 matched | 116 docs/sec
+2026-12-06T10:02:58  INFO      Progress: 20,000 streamed | 841 matched | 117 docs/sec
+2026-12-06T10:03:36  INFO      Progress: 25,000 streamed | 1,013 matched | 120 docs/sec
+2026-12-06T10:04:15  INFO      Progress: 30,000 streamed | 1,204 matched | 121 docs/sec
+2026-12-06T10:04:54  INFO      Progress: 35,000 streamed | 1,444 matched | 122 docs/sec
+2026-12-06T10:05:33  INFO      Progress: 40,000 streamed | 1,662 matched | 123 docs/sec
+2026-12-06T10:06:15  INFO      Progress: 45,000 streamed | 1,834 matched | 123 docs/sec
+2026-12-06T10:06:53  INFO      Progress: 50,000 streamed | 2,010 matched | 123 docs/sec
+2026-12-06T10:07:34  INFO      Progress: 55,000 streamed | 2,193 matched | 123 docs/sec
+2026-12-06T10:08:11  INFO      Progress: 60,000 streamed | 2,392 matched | 124 docs/sec
+2026-12-06T10:08:52  INFO      Progress: 65,000 streamed | 2,596 matched | 124 docs/sec
+2026-12-06T10:09:30  INFO      Progress: 70,000 streamed | 2,805 matched | 124 docs/sec
+2026-12-06T10:10:08  INFO      Progress: 75,000 streamed | 2,979 matched | 125 docs/sec
+2026-12-06T10:10:47  INFO      Progress: 80,000 streamed | 3,181 matched | 125 docs/sec
+2026-12-06T10:11:25  INFO      Progress: 85,000 streamed | 3,436 matched | 125 docs/sec
+2026-12-06T10:12:04  INFO      Progress: 90,000 streamed | 3,584 matched | 126 docs/sec
+2026-12-06T10:12:41  INFO      Progress: 95,000 streamed | 3,678 matched | 126 docs/sec
+2026-12-06T10:13:20  INFO      Progress: 100,000 streamed | 3,776 matched | 126 docs/sec
+2026-12-06T10:13:58  INFO      Progress: 105,000 streamed | 3,945 matched | 126 docs/sec
+2026-12-06T10:14:37  INFO      Progress: 110,000 streamed | 4,170 matched | 127 docs/sec
+2026-12-06T10:15:14  INFO      Progress: 115,000 streamed | 4,326 matched | 127 docs/sec
+2026-12-06T10:15:59  INFO      Progress: 120,000 streamed | 4,515 matched | 126 docs/sec
+2026-12-06T10:16:37  INFO      Progress: 125,000 streamed | 4,691 matched | 126 docs/sec
+2026-12-06T10:17:15  INFO      Progress: 130,000 streamed | 4,892 matched | 127 docs/sec
+2026-12-06T10:17:51  INFO      Progress: 135,000 streamed | 5,072 matched | 127 docs/sec
+2026-12-06T10:18:28  INFO      Progress: 140,000 streamed | 5,250 matched | 127 docs/sec
+2026-12-06T10:19:07  INFO      Progress: 145,000 streamed | 5,436 matched | 127 docs/sec
+2026-12-06T10:19:47  INFO      Progress: 150,000 streamed | 5,604 matched | 127 docs/sec
+2026-12-06T10:20:25  INFO      Progress: 155,000 streamed | 5,801 matched | 127 docs/sec
+2026-12-06T10:21:01  INFO      Progress: 160,000 streamed | 5,980 matched | 128 docs/sec
+2026-12-06T10:21:42  INFO      Progress: 165,000 streamed | 6,155 matched | 127 docs/sec
+2026-12-06T10:22:20  INFO      Progress: 170,000 streamed | 6,319 matched | 128 docs/sec
+2026-12-06T10:22:58  INFO      Progress: 175,000 streamed | 6,492 matched | 128 docs/sec
+2026-12-06T10:23:36  INFO      Progress: 180,000 streamed | 6,673 matched | 128 docs/sec
+2026-12-06T10:24:12  INFO      Progress: 185,000 streamed | 7,023 matched | 128 docs/sec
+2026-12-06T10:24:34  INFO      Progress: 190,000 streamed | 7,230 matched | 130 docs/sec
+2026-12-06T10:25:02  INFO      Progress: 195,000 streamed | 7,399 matched | 130 docs/sec
+2026-12-06T10:25:17  INFO      Progress: 200,000 streamed | 7,558 matched | 132 docs/sec
+2026-12-06T10:25:33  INFO      Progress: 205,000 streamed | 7,714 matched | 134 docs/sec
+2026-12-06T10:25:47  INFO      Progress: 210,000 streamed | 7,893 matched | 136 docs/sec
+2026-12-06T10:26:03  INFO      Progress: 215,000 streamed | 8,071 matched | 138 docs/sec
+2026-12-06T10:26:17  INFO      Progress: 220,000 streamed | 8,218 matched | 140 docs/sec
+2026-12-06T10:26:46  INFO      Progress: 225,000 streamed | 8,502 matched | 141 docs/sec
+2026-12-06T10:28:03  INFO      Progress: 230,000 streamed | 8,773 matched | 137 docs/sec
+2026-12-06T10:28:44  INFO      ============================================================
+2026-12-06T10:28:44  INFO      COMPLETE
+2026-12-06T10:28:44  INFO        Documents streamed (total):   232,560
+2026-12-06T10:28:44  INFO        Documents fast-forwarded:     0
+2026-12-06T10:28:44  INFO        Documents evaluated:          232,560
+2026-12-06T10:28:44  INFO        IP documents matched:         8,900  (3.83%)
+2026-12-06T10:28:44  INFO        Match reasons breakdown:
+2026-12-06T10:28:44  INFO          body_concept              4,520
+2026-12-06T10:28:44  INFO          body_act                  4,154
+2026-12-06T10:28:44  INFO          metadata_act              226
+2026-12-06T10:28:44  INFO        Wall time:                    28.6 min
+2026-12-06T10:28:44  INFO        Output file:                  output/ip_docs.jsonl  (593.6 MB)
+2026-12-06T10:28:44  INFO        Stats written to:             output/filter_stats.json
+2026-12-06T10:28:44  INFO      ============================================================
